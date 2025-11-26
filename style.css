@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #222;
+  color: white;
+  font-family: system-ui;
+}
+.CRUD {
+  width: 80%;
+  margin: auto;
+}
+
+
+.head {
+  text-align: center;
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+
+
+input, button, #total {
+  width: 100%;
+  height: 40px;
+  margin: 5px 0;
+  display: block;
+  border: none;
+  outline: none;
+  border-radius: 15px;
+  background: #111;
+  color: white;
+  padding: 0 10px;
+  font-size: 15px;
+  transition: 0.5s;
+}
+
+input:focus {
+  background: #000;
+  transform: scale(1.06);
+}
+
+.price {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.price input {
+  flex: 1;
+  height: 40px;
+}
+#total {
+  flex: 1;
+  background: rgba(221, 9, 193, 0.566);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#total::before {
+  content: "Total: ";
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  background: #720272;
+  color: white;
+  border-radius: 20px;
+  font-weight: bold;
+}
+button:hover {
+  background: #d406d4bb;
+  letter-spacing: 1px;
+}
+
+
+.search {
+  margin: 20px 0;
+}
+.btnSearch {
+  display: flex;
+  gap: 10px;
+}
+.btnSearch button {
+  flex: 1;
+  height: 40px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  text-align: center;
+  border-collapse: collapse;
+  margin: 20px 0;
+  text-transform: uppercase;
+}
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+
+.update {
+  background:#b226dc9d;
+}
+.delete {
+  background: #b226dc9d;
+}
+.update:hover {
+  background: #cf1ad9;
+}
+.delete:hover {
+  background: #cf1ad9;
+}
+#deleteAll{
+  margin: 20px 0;
+}
